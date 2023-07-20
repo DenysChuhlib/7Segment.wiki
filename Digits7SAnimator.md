@@ -37,7 +37,7 @@ void stopAllAnimation();
 uint8_t getAnimationId(uint16_t pos); // В позиції pos 
 uint8_t getAnimationId();   // Якщо у всих однакова анімація то поверне її id, якщо ні то DIFFERENT_MODS
 
-uint16_t getFrame(uint16_t pos); // Дізнатиця номар кадра анімації в позиції pos
+uint16_t getFrame(uint16_t pos); // Дізнатиця номер кадра анімації в позиції pos
 
 bool nextFrame(uint16_t pos);   // Перейти до наступного кадра в позиції pos
 
