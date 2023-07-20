@@ -15,6 +15,20 @@
 //  XGFEDCBA        // X - Dot
 //  76543210
 
+//  Digits and dots
+//
+//  0.000       first digit with dot
+//  00.00       second digit
+//  000.0       third digit
+//  0000.       fourth digit
+//  0.0.0.0.    all four digits with dot
+//
+//  For displays with just a colon:
+//  00:00       second digit with dot
+//
+//  For displays with dots and colons colon:
+//  0.0:0.0.    all four digits with dot
+
 uint8_t value; // Сире значення (підійде для інших бібліотек)
 
 Digit7SData() {} // Пустий конструктор
