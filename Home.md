@@ -2,8 +2,8 @@
 [![PlatformIO Registry](https://badges.registry.platformio.org/packages/denyschuhlib/library/7Segment.svg)](https://registry.platformio.org/libraries/denyschuhlib/7Segment)
 [![Foo](https://img.shields.io/badge/How%20to%20install%3F-ArduBadge-000282.svg?logo=arduino)](https://www.ardu-badge.com/7Segment)
 
-[![Foo](https://img.shields.io/badge/README-English-fff700.svg?style=for-the-badge)](https://github-com.translate.goog/DenysChuhlib/7Segment/wiki?_x_tr_sl=uk&_x_tr_tl=en)
-[![Foo](https://img.shields.io/badge/README-Руский-fff700.svg?style=for-the-badge)](https://github-com.translate.goog/DenysChuhlib/7Segment/wiki?_x_tr_sl=uk&_x_tr_tl=ru)
+[![Foo](https://img.shields.io/badge/Wiki-English-fff700.svg?style=for-the-badge)](https://github-com.translate.goog/DenysChuhlib/7Segment/wiki?_x_tr_sl=uk&_x_tr_tl=en)
+[![Foo](https://img.shields.io/badge/Wiki-Руский-fff700.svg?style=for-the-badge)](https://github-com.translate.goog/DenysChuhlib/7Segment/wiki?_x_tr_sl=uk&_x_tr_tl=ru)
 
 
 # 7Segment
