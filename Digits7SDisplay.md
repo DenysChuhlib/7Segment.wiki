@@ -27,7 +27,7 @@ void display(const Digits7SArray<DigitsSize>& newDigits);
 void display(uint16_t pos);
 void display(uint16_t pos, const Digit7SData& val);
 
-protected: // Захищені функції
+protected: // Захищені пусті функції для перевизначення
 
 virtual void displayMain(); // Функції які викликаються перед виведенням данних
 virtual void displayMain(uint16_t pos);
