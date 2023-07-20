@@ -1,16 +1,16 @@
-# Digits7SRunningSring
+# Digits7SRunningString
 
 Клас для анімації руху рядка тексту
 
 ```cpp
 
 template <uint16_t DigitsSize = 4> // DigitsSize - кількість сегментів
-class Digits7SRunningSring : public Digits7S<DigitsSize> //(Складається з Digits7S як і Digits7SAnimator)
-// Використовувати так - Digits7SRunningSring<DigitsSize> data;
+class Digits7SRunningString: public Digits7S<DigitsSize> //(Складається з Digits7S як і Digits7SAnimator)
+// Використовувати так - Digits7SRunningString<DigitsSize> data;
 
 public:
 
-Digits7SRunningSring(); // Пустий конструктор
+Digits7SRunningString(); // Пустий конструктор
 
 void setDel(uint16_t del_); // Встановлення затримки 1 кадру
 uint16_t getDel();  // Отримати затримку
