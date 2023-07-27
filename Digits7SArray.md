@@ -28,13 +28,17 @@ Digits7SArray& operator = (Digit7SData newDigits[DigitsSize]);
 
 Digits7SArray& clear(); // Очистити дані (Прирівняння всих до 0)
 
-template <uint16_t size> 
-Digits7SArray& setDigits(const Digits7SArray<size>& newDigits); // Функції для взяття даних з масивів інших розмірів
+// Функції для взяття даних з масивів інших розмірів
+// size - розмір масиву з якого беруться дані
+// pos - позиція в яку вставляються дані
+// num - кількість сегментів які скопіюються
+template <uint16_t size, uint16_t pos = 0, uint16_t num = size> 
+Digits7S& setDigits(const Digits7SArray<size>& newDigits);
 
-template <uint16_t num, uint16_t size>
-Digits7SArray& setDigitsFist(const Digits7SArray<size>& newDigits);
+template <uint16_t size, uint16_t num = size>
+Digits7S& setDigitsFist(const Digits7SArray<size>& newDigits);
 
-template <uint16_t num, uint16_t size>
-Digits7SArray& setDigitsLast(const Digits7SArray<size>& newDigits);
+template <uint16_t size, uint16_t num = size>
+Digits7S& setDigitsLast(const Digits7SArray<size>& newDigits);
 
 ```
