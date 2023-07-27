@@ -33,12 +33,12 @@ Digits7SArray& clear(); // Очистити дані (Прирівняння в�
 // pos - позиція в яку вставляються дані
 // num - кількість сегментів які скопіюються
 template <uint16_t size, uint16_t pos = 0, uint16_t num = size> 
-Digits7S& setDigits(const Digits7SArray<size>& newDigits);
+Digits7SArray& setDigits(const Digits7SArray<size>& newDigits);
 
 template <uint16_t size, uint16_t num = size>
-Digits7S& setDigitsFist(const Digits7SArray<size>& newDigits);
+Digits7SArray& setDigitsFist(const Digits7SArray<size>& newDigits);
 
 template <uint16_t size, uint16_t num = size>
-Digits7S& setDigitsLast(const Digits7SArray<size>& newDigits);
+Digits7SArray& setDigitsLast(const Digits7SArray<size>& newDigits);
 
 ```
